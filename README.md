@@ -18,4 +18,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## 📄 Project Synopsis
 
-[📥 Download Project Synopsis](docs/ResolveDesk_MCA_Project_Synopsis.pdf)
+[📥 Download Project Synopsis](https://github.com/SAHOOPINTU182/ResolveDesk/blob/main/Synopsis/ResolveDesk_MCA_Project_Synopsis.pdf)
